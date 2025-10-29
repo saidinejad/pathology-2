@@ -1,0 +1,655 @@
+{
+    "__type__": "Deck",
+    "children": [],
+    "crowdanki_uuid": "df444536-b4dc-11f0-8d52-d4548b111f10",
+    "deck_config_uuid": "4e381e62-ef6c-11ef-83f6-d4548b111f10",
+    "deck_configurations": [
+        {
+            "__type__": "DeckConfig",
+            "answerAction": 0,
+            "autoplay": true,
+            "buryInterdayLearning": false,
+            "crowdanki_uuid": "4e381e62-ef6c-11ef-83f6-d4548b111f10",
+            "desiredRetention": 0.94,
+            "dyn": false,
+            "easyDaysPercentages": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "fsrsParams5": [
+                28.6978,
+                28.9891,
+                29.1933,
+                29.1933,
+                7.1964,
+                0.5564,
+                1.4667,
+                0.001,
+                1.5688,
+                0.1081,
+                1.0313,
+                1.9345,
+                0.116,
+                0.2938,
+                2.2643,
+                0.2368,
+                3.0473,
+                0.5283,
+                0.6948
+            ],
+            "fsrsParams6": [
+                28.6978,
+                28.9891,
+                29.1933,
+                29.1933,
+                7.1964,
+                0.5564,
+                1.4667,
+                0.001,
+                1.5688,
+                0.1081,
+                1.0313,
+                1.9345,
+                0.116,
+                0.2938,
+                2.2643,
+                0.2368,
+                3.0473,
+                0.5283,
+                0.6948
+            ],
+            "fsrsWeights": [],
+            "ignoreRevlogsBeforeDate": "1970-01-01",
+            "interdayLearningMix": 0,
+            "lapse": {
+                "delays": [
+                    10.0
+                ],
+                "leechAction": 1,
+                "leechFails": 8,
+                "minInt": 1,
+                "mult": 0.0
+            },
+            "maxTaken": 60,
+            "name": "Default",
+            "new": {
+                "bury": false,
+                "delays": [
+                    1.0,
+                    10.0
+                ],
+                "initialFactor": 2500,
+                "ints": [
+                    1,
+                    4,
+                    0
+                ],
+                "order": 1,
+                "perDay": 20
+            },
+            "newGatherPriority": 0,
+            "newMix": 0,
+            "newPerDayMinimum": 0,
+            "newSortOrder": 0,
+            "questionAction": 0,
+            "replayq": true,
+            "rev": {
+                "bury": false,
+                "ease4": 1.3,
+                "hardFactor": 1.2,
+                "ivlFct": 1.0,
+                "maxIvl": 365,
+                "perDay": 500
+            },
+            "reviewOrder": 0,
+            "secondsToShowAnswer": 0.0,
+            "secondsToShowQuestion": 0.0,
+            "sm2Retention": 0.9,
+            "stopTimerOnAnswer": false,
+            "timer": 0,
+            "waitForAudio": true,
+            "weightSearch": ""
+        }
+    ],
+    "desc": "",
+    "dyn": 0,
+    "extendNew": 0,
+    "extendRev": 0,
+    "media_files": [
+        "paste-47e4c055bca3bf39dca0471ac5bb5664c0d933ed.jpg",
+        "paste-95281ee7a2deb6b8797ad0aa4bd29c4324ce7d13.jpg",
+        "paste-9c76c0b3c641bc1acb3587befcde30bcccfdae8e.jpg"
+    ],
+    "name": "Pathology-2",
+    "newLimit": null,
+    "newLimitToday": null,
+    "note_models": [
+        {
+            "__type__": "NoteModel",
+            "crowdanki_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "css": ".card {\n    font-family: arial;\n    font-size: 20px;\n    text-align: center;\n    color: black;\n    background-color: white;\n}\n",
+            "flds": [
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": 991874920854447928,
+                    "name": "Front",
+                    "ord": 0,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                },
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": 1529952001305201627,
+                    "name": "Back",
+                    "ord": 1,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                }
+            ],
+            "latexPost": "\\end{document}",
+            "latexPre": "\\documentclass[12pt]{article}\n\\special{papersize=3in,5in}\n\\usepackage[utf8]{inputenc}\n\\usepackage{amssymb,amsmath}\n\\pagestyle{empty}\n\\setlength{\\parindent}{0in}\n\\begin{document}\n",
+            "latexsvg": false,
+            "name": "Basic",
+            "originalStockKind": 1,
+            "req": [
+                [
+                    0,
+                    "any",
+                    [
+                        0
+                    ]
+                ]
+            ],
+            "sortf": 0,
+            "tags": "N4.L@40b98cc",
+            "tmpls": [
+                {
+                    "afmt": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Back}}",
+                    "bafmt": "",
+                    "bfont": "",
+                    "bqfmt": "",
+                    "bsize": 0,
+                    "did": null,
+                    "id": -8159597958868431343,
+                    "name": "Card 1",
+                    "ord": 0,
+                    "qfmt": "{{Front}}"
+                }
+            ],
+            "type": 0
+        }
+    ],
+    "notes": [
+        {
+            "__type__": "Note",
+            "fields": [
+                "منظور از clonal<br>بودن تومورها چیست؟",
+                "یعنی کل تومور فقط از یدونه سلول مادری به وجود امده"
+            ],
+            "guid": "QPR|}~!2qt",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "معیار و الگوی اصلی پیشروی تومور چیست",
+                "انتخاب داروینی یا بقای بهترین براساس میزان بدخیمی و مهاجم بودن بیشتر"
+            ],
+            "guid": "G($_4pB.Vh",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "تومور خوش خیم در چه شرایطی میتواند مرگبار باشد؟",
+                "نزدیک یه ارگان یا ساختار حساس باشه"
+            ],
+            "guid": "ybr6L.pSzb",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "3 ویژگی اصلی تومورخوش خیم",
+                "میکروسکوپیکه<br>متاستاز نمیکنه<br>قابل خارج کردن با جراحیه"
+            ],
+            "guid": "J/iz^g/Kct",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "استرومای تومور چیه؟",
+                "سلول های همبند و رگ و التهابی که نئوپلاستی نیستن&nbsp;"
+            ],
+            "guid": "t+In~GbF~J",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "پسوند oma<br>برای چه تومورهاییه؟",
+                "تومورهای خوش خیم"
+            ],
+            "guid": "d74Tv7x2J&",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "هر یک از اصطلاحات زیر را تعریف کنید:<br>ادنوما<br>پاپیلوما<br>پولیپ<br>سیستادنوما",
+                "اغلب تورموهای خوش خیم اپیتلیالی که میتوانند دارای ساختار غده ای باشند.<br>تورموهای پوششی خوش خیم که شاخه های انگشت مانند دارن.<br>برجستگی های مخاطی قابل مشاهدهه که معمولا تومور خوش خیم هستن ولی میتونن بدخیم یا فقط التهابی باشن.<br>کیست های تو خالی که معمولا در تخمدان دیده میشن."
+            ],
+            "guid": "qmgT-6!X8|",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "سارکوما پسوند کدام نوع تومورهاست؟",
+                "مزانشیمی جامد (یعنی غیر از خون و لنف)"
+            ],
+            "guid": "t:F(qc(e]W",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "لنفوما نئوپلاسم خوش خیم لنفیه",
+                "نه<br>نئوپلاسم بدخیمه<br>معادل لوکمیا است"
+            ],
+            "guid": "D0dPvZ%Lv!",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "تمام تومورهای بدخیم اپیتلیالی ......",
+                "کارسینوما"
+            ],
+            "guid": "yR$}GW]CxB",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "کدام نوع از تومورها به ندرت یا اصلا تمایز پیدا نمیکنند؟",
+                "کارسینوماها"
+            ],
+            "guid": "h<,/~3/*3Q",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "تومور های ترکیبی از چند سلول مادری منشا میگیرند",
+                "خیر<br>از یه سلول مادر بنیادی که قابلیت تمایز زیادی داره به وجود میامن"
+            ],
+            "guid": "i^FWCav5Dl",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "پلئومورفیک ادنوما چه توموریه؟",
+                "تومور ترکیبی غدد بزاقی که ممکنه داخلش استخوان یا غضروف دیده بشه<br><img src=\"paste-9c76c0b3c641bc1acb3587befcde30bcccfdae8e.jpg\">"
+            ],
+            "guid": "f7j(a[[yuR",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "تراتوما چیست",
+                "تومور ترکیبی ای که سلول هاش چندین منشا جنینی متفاوت دارن در نتیجه از یه سلول زایای توتی پتان در تخمدان یا بیضه یا بقایای جنینی خط میانی به وجود اومدن.<br>(totipotent germ cell progenitor)"
+            ],
+            "guid": "e7NmKk<.p`",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "4 تومور بدخیم استثا با پسوند oma",
+                "لنفوما<br>ملانوما<br>سمینوما<br>مزوتلیوما"
+            ],
+            "guid": "KE%t>d}?./",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "کیست درمویید چه نئوپلاسمیه؟",
+                "تومور خوش خیم تراتوما معمولا در تخمدان"
+            ],
+            "guid": "kC+$5^t&s4",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "هامارتوما چه توموریه؟",
+                "تومور خوش خیم شامل سلول های مشابه بافت منشاش که نامنظم رشد کردن"
+            ],
+            "guid": "dR>a,VIs43",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "کوریستوما چیست؟",
+                "توده ای طبیعی از سلول های یه بافت طبیعی در یه محل دیگه مثلا رشد سلول های پانکراسی در زیرمخاط روده&nbsp;<br>(بافت نابجا)"
+            ],
+            "guid": "jH3IS{}H7{",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "اناپلازی ویژگی تومور خوش خیمه یا بدخیم؟",
+                "بدخیم"
+            ],
+            "guid": "c)$2N#vVOM",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "یک سرطان فاقد اناپلازی را نام ببر و بگو پس بر چه اساسی بدخیم محسوب میشه؟",
+                "ادنوکارسینوما<br>چون به بافت های اطرافش حمله میکنه"
+            ],
+            "guid": "efSwZ:+5rw",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "اناپلازی یعنی چی",
+                "یعنی از بین رفتن تمایز<br>تمایززدایی<br>برگشت به قبل از تمایز سلولی"
+            ],
+            "guid": "oFIg-p&vb8",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "تومور سیروز چیه؟",
+                "تومور بدخیمی که استروماش به بافت فیبروزی تبدیل شده (دسموپلازی)"
+            ],
+            "guid": "Ds)KkC=0o_",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "اناپلازی در سرطان چگونه رخ میده؟ دو روش&nbsp;",
+                "1. carcinogenesis: سلول بالغ تمایززدایی میشه<br>2. منشا گرفتن از سلول های بنیادی که موفق به تمایز نشدن"
+            ],
+            "guid": "v&tPK)sf)w",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "4 ویژگی سلول های اناپلاستی",
+                "1. پلئومورفیسم سلولی و هسته ای:&nbsp;<br>2. جاینت سل های توموری<br><img src=\"paste-95281ee7a2deb6b8797ad0aa4bd29c4324ce7d13.jpg\"><br>3. میتوز غیرتیپیک (دوک های تقسیم زیاد)<br><img src=\"paste-47e4c055bca3bf39dca0471ac5bb5664c0d933ed.jpg\"><br>4. از دست دادن قطبیت (جهت گیری و نظمشو از دست میده)"
+            ],
+            "guid": "lLDxWa.eEm",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "تولید هورمون های اکتوپیک توسط چه نوع توموری رخ میده؟",
+                "خوش خیم چون اناپلاستی نشده و عملکرد طبیعیشو حفظ کرده"
+            ],
+            "guid": "blKXaj6j-D",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "تفاوت دیسپلازی و هامارتوما",
+                "دیسپلازی حالت پیش سرطانیه ولی هامارتوما تومور خوش خیمه (هرگز بدخیم نمیشه)<br>سلول های دیسپلازی شده شکلشون دیگه طبیعی نیست و پلئومورفن ولی هامارتوما طبیعیه<br>هر دو ساماندهی بافتی رو تغییر میدن"
+            ],
+            "guid": "EzlvlJof/Y",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "carcinoma in situ چیست؟",
+                "وقتی که دیسپلازی کل ضخامت بافت رو درگیر کنه وارد حالت پیش سرطانی میشیم"
+            ],
+            "guid": "va-NE<A@V(",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "کپسول برای کدام انواع تومورهاست؟ چرا؟",
+                "خوش خیم<br>چون کند رشد میکنه و استروماش کپسول میسازه"
+            ],
+            "guid": "y_UYg0Af20",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "تومورهای دارای کپسول توانایی حرکت ندارن",
+                "غلطه<br>میشه با کپسولشون حرکت کنن"
+            ],
+            "guid": "okSG<;&,Ny",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "دو نئوپلاسم خوش خیم فاقد کپسول نام ببر",
+                "لیومیوما رحم (دورش میومتره)<br>همانژیوم (کلا تومورهای خوش خیم عروق)"
+            ],
+            "guid": "pZkc8N3`~I",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "یک سرطان دارای کپسول نام ببر. چرا؟",
+                "فولیکولار کارسینومای تیرویید<br>چون اروم رشد میکنن ولی بازم زبانه های میکروسکوپی نفوذ کرده به اطراف داره"
+            ],
+            "guid": "wmS%N-ck.g",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "سرطان چه تومور جامدی متاستاز نداره؟",
+                "سرطان های پوست به جز ملانوما<br>سرطان های اولیه سیستم عصبی مرکزی"
+            ],
+            "guid": "JtF`x4Ts!3",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "بهترین معیار تشخیص تومور خوش خیم؟",
+                "کپسول داشتن بدون نفوذ به اطراف"
+            ],
+            "guid": "Oh|MGx$e,.",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "3 راه پراکندگی سرطان",
+                "1. seeding حفرات بدن<br>2. لنفاوی<br>3. هماتوژنی (خونی)"
+            ],
+            "guid": "yM`rsZyN5X",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "پراکندگی کدام سرطان به طور خاص از طریق حفرات بدن انجام میشود؟",
+                "تومور بدخیم تخمدان که فقط هم سطح حفره صفاقی رو میپوشونه و به بافت های زیرین حمله نمیکنه"
+            ],
+            "guid": "c:^7Ux^M)<",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "تیپیک ترین راه پراکندگی سرطان",
+                "لنفاوی"
+            ],
+            "guid": "QLfM.Vn0:4",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "گره های لنفاوی نگهبان چی هستن؟",
+                "گره لنفاوی ای که قبل از همه لنف از تومور بدخیم بهش میرسه"
+            ],
+            "guid": "HgvQWduW/:",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "علل احتمالی بزرگ شدن غده لنفی نزدیک تومور بدخیم",
+                "سرطانی شدن غده لنفاوی<br>لنفادنیت بخاطر واکنش ایمنی به نکروز سلول های نئوپلاسم و انتی ژن توموری (هایپرپلازی واکنشی)"
+            ],
+            "guid": "CTw(2jUzmc",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "پراکندگی هماتوژنی سرطان از طریق کدام عروق معمولا رخ میده؟",
+                "سیاه رگ ها"
+            ],
+            "guid": "l!UyfRV?wi",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "سرطان هر یک از ارگان های زیر از طریق پراکندگی هماتوژنی به کجا میرسه؟<br>سیستم پورت (دستگاه گوارش)<br>سیستم کاوا<br>نزدیک ستون مهره<br>کلیه و کبد",
+                "&nbsp;=&gt; کبد<br>&nbsp;=&gt; شش<br>&nbsp;=&gt; نخاع<br>&nbsp;=&gt; دیواره سیاهرگی مانند مار و راست قلب"
+            ],
+            "guid": "J~aluXhP2N",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "هریک از ارگان های زیر به کدام ارگان متاستاز میکنند؟<br>پروستات<br>برونش<br>نوروبلاستوما<br>ملانومای uveal (چشم)",
+                "استخوان<br>غده ادرنال و مغز<br>کبد و استخوان ها<br>کبد"
+            ],
+            "guid": "f7ZPzW>;3t",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "تومورهایی که در التهاب های مزمن به وجود میان معمولا ........... هستند",
+                "بدخیم<br>اکثرا کارسینوما هستن ولی مزوتلیوما و لنفوما هم هستن"
+            ],
+            "guid": "nVbETBa<BD",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "نقص ایمنی موجب افزایش کدام نوع از تومورها میشود؟",
+                "سرطان های ناشی از ویروس: لنفوما و کارسینوما و برخی سارکوما ها"
+            ],
+            "guid": "eg8ExU#r5,",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "4 ضایعه احتمالی برای ایجاد کارسینوما را نام ببر",
+                "متاپلازی و دیسپلازی سنگفرشی مخاط نای<br>هایپرپلازی و دیسپلازی اندومتریوم<br>لوکوپلاکی حفره دهان و پنیس و فرج<br>ادنومای پرزدار کولون"
+            ],
+            "guid": "q<^k!*NJ@-",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "هیچ تومور خوش خیمی بدخیم نمیشود",
+                "غلطه<br>هر تایپ تومور خوش خیمی با مقدار خاصی از ریسک بدخیمی ارتباط داره که میتونه زیاد تا 0 باشه.<br>(ولی به طور کلی میشه درست هم در نظر گرفت)"
+            ],
+            "guid": "Q2$>1e3$@*",
+            "note_model_uuid": "4e3832ee-ef6c-11ef-994e-d4548b111f10",
+            "tags": []
+        }
+    ],
+    "reviewLimit": null,
+    "reviewLimitToday": null
+}
